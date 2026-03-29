@@ -1,0 +1,12 @@
+#include <windows.h>
+#include <ntverp.h>
+
+#define VER_FILETYPE              VFT_DLL
+#define VER_FILESUBTYPE           VFT2_UNKNOWN
+#define VER_FILEDESCRIPTION_STR   "MikMod sound library"
+
+#define VER_INTERNALNAME_STR      "mikmod.dll"
+#define VER_ORIGINALFILENAME_STR  "mikmod.dll"
+#undef  VER_COMPANYNAME_STR
+#define VER_COMPANYNAME_STR       "MIKMOD.SF.NET"
+#include <common.ver>
